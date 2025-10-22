@@ -1,0 +1,150 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto auto auto;
+    background: #1d0f26;
+    flex-wrap: wrap;
+}
+
+.header {
+   
+    display: grid;
+    grid-template-columns:auto;
+
+}
+.logo {
+    font-size: 1.875rem;
+    color: antiquewhite;
+    padding: 0.938rem;
+ }
+ .nav {
+    display: grid;
+  grid-template-columns: repeat(3,100px);
+  justify-content: end;
+ }
+ .nav a {
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 1.125rem;
+    padding: 1.25rem;
+  
+ }
+ .nav a:hover {
+    color: brown;
+font-size: larger;
+
+ }
+.hero {
+    background-color: antiquewhite;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 1.25rem;
+    gap: 2.75rem;
+    height: 70vh;
+    flex-wrap: wrap;
+
+}
+.hero-text h1 {
+    color:#330750 ;
+    font-size: 3.75rem;
+    margin-bottom: 20px;
+  
+}
+.hero-text p {
+    color: #330750;
+    font-size: 1.563rem;
+    padding: 1.05rem ;
+}
+
+.btn {
+    background-color: rgb(81, 36, 110);
+    border: none;
+    border-radius: 0.938rem;
+    cursor: pointer;
+    flex-wrap: wrap;
+    text-decoration: none;
+   color:antiquewhite;
+    font-size: 1.25rem;
+padding: 1.05rem;
+  justify-content: center;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.btn:hover {
+    background-color: brown;
+    font-size: larger;
+}
+.hero-image {
+    background: #330750;
+    height: 60vh;
+    width: 100%;
+    padding: 0.29rem;
+    flex-wrap: wrap;
+ 
+}
+.hero-image img {
+    justify-content: center;
+    height:60vh ;
+    width: 100%;
+
+}
+.feedback {
+    background: #330750;
+    padding:2.5rem;
+}
+
+.feedback a {
+    text-decoration: none;
+    color: antiquewhite;
+    font-size: 1.25rem;
+}
+.feedback p {
+    color: antiquewhite;
+    font-size: 1.05rem;
+}
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 1.25rem;
+    padding: 2.5rem;
+    flex-wrap: wrap;
+
+
+}
+
+
+.card {
+    background: antiquewhite;
+    padding: 1.25rem;
+    border-radius: 0.625rem;
+    height: 50vh;
+    flex-wrap: wrap;
+}
+.card h3 {
+    color: #1d0f26;
+}
+.card p {
+    color:#330750;
+    font-size: 1.025rem;
+}
+.star {
+    margin: 1.5rem ;
+    padding: 2.8rem;
+}
+.outlet-card {
+    margin-top: -1.5rem;
+    font-weight: bold;
+    color: #330750;
+}
+    footer {
+        background: antiquewhite;
+        text-align: center;
+        padding: 1.25rem;
+        font-size: 1.25rem;
+        flex-wrap: wrap;
+    }
